@@ -1,0 +1,17 @@
+=======JUGADOR=========
+Nombre: asd 
+ Clase: Barbaro 
+ Vida: 100,00 
+ Defensa: 0,00 
+ Energía: 0,00 
+ Daño: 27,00 
+ Velocidad de ataque: 0
+============ENEMIGOS===========
+Nombre: asd 
+ Clase: Barbaro 
+ Vida: 100,00 
+ Defensa: 0,00 
+ Energía: 0,00 
+ Daño: 27,00 
+ Velocidad de ataque: 0
+-------------------------------------------
